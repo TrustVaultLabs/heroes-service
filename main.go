@@ -35,9 +35,11 @@ func main() {
 	if err != nil {
 		fmt.Printf("Unable to install and instantiate the chaincode: %v\n", err)
 	}
+
 	// Launch the web application listening
 	app := &controllers.Application{
 		Fabric: &fSetup,
 	}
 	web.Serve(app)
+
 }
